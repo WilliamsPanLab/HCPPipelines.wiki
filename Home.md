@@ -2,14 +2,17 @@ Welcome to the PanLab HCP Pipelines wiki!
 
 Settings:
 Pre FreeSurfer:
+
    TE="2.46"
    T1wSampleSpacing="0.000011999" # For General Electric scanners, 1/((0018,0095)*(0028,0010))
    T2wSampleSpacing="0.000008000" # For General Electric scanners, 1/((0018,0095)*(0028,0010))
 
 FreeSurfer
+
    No changeable settings
 
 Post FreeSurfer
+
    GrayordinatesResolutions="2" #Usually 2mm, but will we need to change this since our functionals are 2.46
    HighResMesh="164" #Usually 164k vertices
    LowResMeshes="32" #Usually 32k vertices, if multiple delimit with @, must already exist in templates dir
