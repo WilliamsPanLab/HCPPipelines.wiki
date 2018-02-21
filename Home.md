@@ -1,6 +1,7 @@
-Welcome to the PanLab HCP Pipelines wiki! 
+Welcome to the PanLab HCP Pipelines wiki! Forked from WashU ~Nov 16
 
-Settings:
+**Settings**
+
 Pre FreeSurfer:
 
     TE="2.46"
