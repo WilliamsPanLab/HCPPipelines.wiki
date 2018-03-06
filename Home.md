@@ -7,7 +7,7 @@ Pre FreeSurfer:
     TE="2.46"
     T1wSampleSpacing="0.000011999" # For General Electric scanners, 1/((0018,0095)*(0028,0010))
     T2wSampleSpacing="0.000008000" # For General Electric scanners, 1/((0018,0095)*(0028,0010))
-
+    Tempaltes: Use .8mm MNI templates
 FreeSurfer
 
     No changeable settings
