@@ -23,12 +23,12 @@ Makes the following folders and files:
       3. T1w_acpc_to_MNI_nonlin.nii.gz # warping rough linear and nonlinear image to the high res template
     * xfms
       Transformation matrices and warp fields
-    * BiasFieldCorrection_sqrtT1wXT1w
-      1. T1w_acpc_dc_brain.nii.gz #
-      2. T1w_acpc_dc_restore.nii.gz #
-      3. bias_raw.nii.gz #
-      4. T1wmultT2w_brain_norm_s5.nii.gz #
-      5. T1wmultT2w_brain_norm.nii.gz #
+    * BiasFieldCorrection_sqrtT1wXT1w 
+      1. T1w_acpc_dc_brain.nii.gz # suffix of "_dc" indicates distortion corection. since we do not do distortion correction, T1w_acpc and T1w_acpc_dc are equivalent
+      2. T1w_acpc_dc_restore.nii.gz # T1w_acpc image corrected by the bias_field image
+      3. bias_raw.nii.gz # take the normalized sqrt image (but not smoothed image), mask out the csf and "extrapolate" to the entire FOV
+      4. T1wmultT2w_brain_norm_s5.nii.gz # T1wmultT2w_brain_norm.nii.gz smoothed by a bias field smoothing sigma (in our case 5)
+      5. T1wmultT2w_brain_norm.nii.gz # Literally sqrt(|T1w * T2w|)/mean(sqrt(|T1w * T2w|)) (our guess of bias field correction) 
   2. T2w
     * ACPCAlignment
       1. robustroi.nii.gz #
