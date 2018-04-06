@@ -55,3 +55,10 @@ Generic Surface Volume:
     grayordinates space with 91282 grayordinates.  Can be different from the FinalfMRIResolution 
 
     RegName="MSMSulc" #MSMSulc is recommended
+
+Task fMRI
+
+    critical_z: based on design matrix, estimated
+    dwell time: for pre-stat analysis, defaults to .7, not relevant for PanLab use
+    highpass temporal filtering: 200 default in connectome, will continue to use 200 
+    
